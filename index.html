@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#5a0006">
+  <meta name="description" content="Um convite especial para você!">
+  <title>Um convite especial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <div class="glow glow-one" aria-hidden="true"></div>
+    <div class="glow glow-two" aria-hidden="true"></div>
+    <section class="invite-card" aria-labelledby="headline">
+      <div class="eyebrow"><span class="sparkle" aria-hidden="true">✦</span> VOCÊ FOI CONVIDADA</div>
+      <h1 id="headline">Tenho um convite<br><span>especial</span> pra você</h1>
+      <div class="event-note">
+        <span class="event-icon" aria-hidden="true">✺</span>
+        <div><p class="event-label">O EVENTO</p><p class="event-name" id="event-name">Festa da ETEC</p><p class="event-date" id="event-date">Uma data especial está chegando</p></div>
+      </div>
+
+      <form id="invite-form">
+        <fieldset class="choice-block">
+          <legend>Você aceita ir comigo?</legend>
+          <div class="choice-row">
+            <label class="choice choice-yes"><input type="radio" name="accept" value="Sim" id="accept-yes"><span class="choice-mark" aria-hidden="true">♥</span><span>Sim, eu aceito!</span></label>
+            <button type="button" class="choice choice-no" id="no-button" aria-label="Não (opção indisponível)"><span class="choice-mark" aria-hidden="true">♡</span><span>Não</span></button>
+          </div>
+          <p class="hint" id="choice-hint" aria-live="polite">Escolhe com carinho… 💌</p>
+        </fieldset>
+
+        <section class="details" id="details" aria-hidden="true" inert>
+          <div class="section-heading"><span class="step">02</span><div><p class="event-label">AGORA, OS DETALHES</p><h2>Vamos combinar?</h2></div></div>
+          <label class="field-label" for="name">Como posso te chamar?</label>
+          <input class="text-input" id="name" name="name" autocomplete="name" placeholder="Seu nome" required>
+
+          <label class="field-label" for="address">Qual é o endereço da sua casa?</label>
+          <input class="text-input" id="address" name="address" autocomplete="street-address" placeholder="Rua, número, bairro e cidade" required>
+
+          <label class="field-label" for="time">Que horas eu passo aí?</label>
+          <input class="text-input" id="time" name="time" type="time" required>
+
+          <label class="field-label" for="food">Quer comer alguma coisa antes ou depois?</label>
+          <select class="text-input" id="food" name="food" required>
+            <option value="" disabled selected>Escolha uma opção</option>
+            <option>Antes do evento</option><option>Durante o evento</option><option>Depois do evento</option><option>Antes e depois 😋</option><option>Não precisa, obrigada</option>
+          </select>
+
+          <label class="field-label" for="extra">Algum recadinho ou preferência? <span>(opcional)</span></label>
+          <textarea class="text-input" id="extra" name="extra" rows="3" placeholder="Pode contar pra mim…"></textarea>
+          <button class="submit-button" type="submit">Confirmar presença <span aria-hidden="true">→</span></button>
+          <p class="privacy-note">Suas respostas serão preparadas para envio pelo WhatsApp.</p>
+        </section>
+      </form>
+      <p class="footer-note">Feito especialmente pra você <span aria-hidden="true">♥</span></p>
+    </section>
+  </main>
+</body>
+</html>
